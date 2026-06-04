@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Model weights
+dinov2_weights/
+
+# Training checkpoints
+checkpoints/
+
+# Logs
+logs/
+
+# Cache
+norm_cache/
+
+# Data (large files)
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

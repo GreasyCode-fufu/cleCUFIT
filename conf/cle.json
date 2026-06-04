@@ -1,0 +1,7 @@
+{
+    "epoch": "100",
+    "id_dataset": "/home/u2318483067/cledata/freshCLE",
+    "batch_size": 32,
+    "save_path": "./checkpoints/CLE/",
+    "num_classes": 2
+}
